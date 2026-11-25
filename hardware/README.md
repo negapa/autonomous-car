@@ -1,12 +1,12 @@
 # PCB for an Autonomous Vehicle
 
-A power and motor-control board I designed for my university team's self-driving car (Iran Open RoboCup, TechOlympics, Fira Autonomous Vehicle
+A power and motor control board I designed for my university team's self driving car (Iran Open RoboCup, TechOlympics, Fira Autonomous Vehicle
 league). Before it, the car was a pile of loose modules and jumper wires. This board puts the power supply, regulators, the motor
 driver and the sensor connections on one PCB between the battery and a Raspberry Pi.
 
 I drew the schematic, read the datasheets to work out how each part should be connected, designed the board in Altium
 Designer, drew some of the footprints myself to match parts that are sold in my country, had the board manufactured, and
-soldered it. It is single-sided, with a few jumper wires where a second layer would have been needed.
+soldered it. It is single sided, with a few jumper wires where a second layer would have been needed.
 
 ![The assembled board](images/assembled_board.png)
 
@@ -39,7 +39,7 @@ has its own fuse and its own LED, and a third LED (D17) shows that the battery r
 ### Motor driver
 The L298N has two H-bridges, one for each rear motor. Its inputs and enable pins come from the Pi through two 3-pin headers
 (P1 and P3), and the motors connect to P2 and P4. Every output has a 1N4007 diode to the supply and another to ground, to
-absorb the voltage spike a motor makes when it is switched off. The current-sense pins are tied to ground, so the board
+absorb the voltage spike a motor makes when it is switched off. The current sense pins are tied to ground, so the board
 does not measure motor current.
 
 ### Ultrasonic sensors
@@ -47,8 +47,8 @@ There are three headers for SRF05 sensors (GND, echo, trigger, 5 V). The sensor'
 pins work at 3.3 V, so each echo line goes through a 330 Ω and a 470 Ω resistor to ground and the Pi reads the middle point:
 5 V × 470 / (330 + 470) ≈ 2.9 V. The trigger goes straight from the Pi to the sensor.
 
-### Servo signal and pull-down
-The PWM signal from the Pi reaches the servo header through R5, a 4.7 kΩ pull-down to ground. It is there to stop jitter
+### Servo signal and pull down
+The PWM signal from the Pi reaches the servo header through R5, a 4.7 kΩ pull down to ground. It is there to stop jitter
 and unintended control signals on the servo when the Pi pin is not driving the line.
 
 ### Layout and build
