@@ -1,7 +1,6 @@
 # Autonomous car
 
-The electronics and vision code I made for my university team's self-driving car (Iran Open RoboCup, self-driving car
-league). The car is small and drives on a Raspberry Pi using classical computer vision with OpenCV, with no machine
+The electronics and vision code I made for my my university team's self driving car (Iran Open RoboCup, TechOlympics, Fira Autonomous Vehicle league). The car is small and drives on a Raspberry Pi using classical computer vision with OpenCV, with no machine
 learning. This repo only has my own parts of it: the control board, the ultrasonic distance sensing, and the traffic-sign
 detection. The rest of the car's software is not included.
 
