@@ -1,0 +1,12 @@
+# Altium temporary files and generated folders
+*.$$$
+*.PcbDocPreview
+*.SchDocPreview
+History/
+__Previews/
+Project Logs for*/
+Project Outputs for*/
+
+# Operating system
+Thumbs.db
+.DS_Store
