@@ -1,7 +1,7 @@
-# Control board for an autonomous car
+# PCB for an Autonomous Vehicle
 
-A power and motor-control board I designed for my university team's self-driving car (Iran Open RoboCup, self-driving car
-league). Before it, the car was a pile of loose modules and jumper wires. This board puts the power supply, the motor
+A power and motor-control board I designed for my university team's self-driving car (Iran Open RoboCup, TechOlympics, Fira Autonomous Vehicle
+league). Before it, the car was a pile of loose modules and jumper wires. This board puts the power supply, regulators, the motor
 driver and the sensor connections on one PCB between the battery and a Raspberry Pi.
 
 I drew the schematic, read the datasheets to work out how each part should be connected, designed the board in Altium
@@ -12,7 +12,7 @@ soldered it. It is single-sided, with a few jumper wires where a second layer wo
 
 ## What the board does
 
-![Block diagram](images/block_diagram.svg)
+![Block diagram](images/Motor_Driver_PCB6_Page1.jpg)
 
 | Block | Parts | Job |
 |---|---|---|
@@ -28,12 +28,12 @@ soldered it. It is single-sided, with a few jumper wires where a second layer wo
 
 ### Power
 The battery is a 3-cell Li-Po (about 9 to 12.6 V). It goes through a fuse (F1) and a toggle switch (S2) onto one switched
-rail, called `Vin2` in the schematic. Three things are connected to it: the motor driver and two LM2576 step-down
+rail, called Vin2 in the schematic. Three things are connected to it: the motor driver and two LM2576 step-down
 regulators.
 
 The two regulators are built the same way: an LM2576, a 100 µH inductor, a Schottky diode, and a 2200 µF capacitor at the
 input and at the output. The first makes the 5 V rail. The second feeds the steering servo, and its output can be changed
-with the trimmer R6, so the voltage can be matched to the servo. That net is named `V5.9` in the schematic. Each output
+with the trimmer R6, so the voltage can be matched to the servo. That net is named V5.9 in the schematic. Each output
 has its own fuse and its own LED, and a third LED (D17) shows that the battery rail is on.
 
 ### Motor driver
@@ -64,14 +64,5 @@ locally. The photo above shows the board as it was built from this design.
 |---|---|
 | `control_board.PcbDoc` | Altium Designer PCB layout (the source file) |
 | `schematic_PCB6.pdf` | Schematic, plus two views of the layout |
-| `BOM.csv` | Parts list taken from the schematic |
+| `parts.csv` | Parts list taken from the schematic |
 | `images/` | Photo of the assembled board, layout render, block diagram |
-
-## Notes
-- This is the sixth version of the design (the schematic PDF is named PCB6). I drew several boards before it and I no longer
-  have those files, so only this one is in the repo. The ultrasonic and sign-detection code that goes with this board is in
-  [`../software`](../software).
-- I did not record which LM2576 variant I soldered. The schematic uses the `LM2576S-5.0` symbol. The fuse ratings and the
-  Schottky diode part are not recorded either, which is why they are marked "not stated" in the BOM.
-- Altium stores file paths and library details inside its files. I overwrote some of that text (my folder paths and the
-  contact details of a component-library author) in the PcbDoc and the PDF. The design itself is unchanged.
