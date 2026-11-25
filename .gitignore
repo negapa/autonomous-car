@@ -7,6 +7,10 @@ __Previews/
 Project Logs for*/
 Project Outputs for*/
 
+# Python
+__pycache__/
+*.pyc
+
 # Operating system
 Thumbs.db
 .DS_Store
