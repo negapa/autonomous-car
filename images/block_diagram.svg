@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 575" width="980" height="575">
+<title>Block diagram of the control board</title>
+<rect width="980" height="575" fill="#ffffff"/>
+<rect x="40" y="30" width="190" height="55" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="135.0" y="53.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">3S Li-Po battery</text>
+<text x="135.0" y="71.5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">BAT1, or charge jack J1</text>
+<rect x="270" y="30" width="90" height="55" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="315.0" y="62.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">F1 fuse</text>
+<rect x="395" y="30" width="120" height="55" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="455.0" y="62.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">S2 power switch</text>
+<path d="M 230 57 L 270 57" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="270,57 262.6,60.1 262.6,53.9" fill="#555"/>
+<path d="M 360 57 L 395 57" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="395,57 387.6,60.1 387.6,53.9" fill="#555"/>
+<path d="M 455 85 L 455 125" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="455,125 451.9,117.6 458.1,117.6" fill="#555"/>
+<path d="M 380 57 L 380 12 L 680 12 L 680 30" fill="none" stroke="#555" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="680,30 676.9,22.6 683.1,22.6" fill="#555"/>
+<rect x="620" y="30" width="120" height="55" rx="8" fill="#E6EEF8" stroke="#3B6FA5" stroke-width="1.5"/>
+<text x="680.0" y="62.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">S1 push button</text>
+<rect x="790" y="30" width="170" height="55" rx="8" fill="#E6EEF8" stroke="#3B6FA5" stroke-width="1.5"/>
+<text x="875.0" y="53.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">Multimeter1 header</text>
+<text x="875.0" y="71.5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">read battery voltage</text>
+<path d="M 740 57 L 790 57" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="790,57 782.6,60.1 782.6,53.9" fill="#555"/>
+<rect x="40" y="125" width="920" height="26" rx="6" fill="#F6D8CF" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="500" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">Vin2: switched battery rail (3S Li-Po, roughly 9 to 12.6 V)</text>
+<rect x="40" y="195" width="280" height="80" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="180.0" y="231.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">L298N motor driver (U1)</text>
+<text x="180.0" y="249.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">8 x 1N4007 flyback diodes</text>
+<text x="180.0" y="264.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">220 uF bulk capacitor</text>
+<rect x="360" y="195" width="280" height="80" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="500.0" y="231.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">LM1: LM2576 buck regulator</text>
+<text x="500.0" y="249.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">100 uH, Schottky diode</text>
+<text x="500.0" y="264.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">2 x 2200 uF</text>
+<rect x="680" y="195" width="280" height="80" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="820.0" y="231.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">LM2: LM2576 buck regulator</text>
+<text x="820.0" y="249.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">same stage, plus R6 trimmer</text>
+<text x="820.0" y="264.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">that tunes the output</text>
+<path d="M 180 151 L 180 195" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="180,195 176.9,187.6 183.1,187.6" fill="#555"/>
+<path d="M 500 151 L 500 195" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="500,195 496.9,187.6 503.1,187.6" fill="#555"/>
+<path d="M 820 151 L 820 195" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="820,195 816.9,187.6 823.1,187.6" fill="#555"/>
+<rect x="40" y="315" width="280" height="60" rx="8" fill="#E8F3EA" stroke="#4A8B5C" stroke-width="1.5"/>
+<text x="180.0" y="341.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">Two rear DC motors</text>
+<text x="180.0" y="359.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">outputs P2 and P4</text>
+<rect x="360" y="315" width="280" height="60" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="500.0" y="341.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">5 V rail (after F2 fuse)</text>
+<text x="500.0" y="359.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">powers the Pi, L298N logic, sensors</text>
+<rect x="680" y="315" width="280" height="60" rx="8" fill="#FBE9E7" stroke="#BF5B3A" stroke-width="1.5"/>
+<text x="820.0" y="341.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">Servo rail (after F3 fuse)</text>
+<text x="820.0" y="359.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">about 5.9 V (net V5.9), header PSerO1</text>
+<path d="M 180 275 L 180 315" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="180,315 176.9,307.6 183.1,307.6" fill="#555"/>
+<path d="M 500 275 L 500 315" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="500,315 496.9,307.6 503.1,307.6" fill="#555"/>
+<path d="M 820 275 L 820 315" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="820,315 816.9,307.6 823.1,307.6" fill="#555"/>
+<rect x="360" y="405" width="280" height="55" rx="8" fill="#E8F3EA" stroke="#4A8B5C" stroke-width="1.5"/>
+<text x="500.0" y="428.5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">3 x SRF05 ultrasonic sensors</text>
+<text x="500.0" y="446.5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">UltraS1 to UltraS3</text>
+<path d="M 500 375 L 500 405" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="500,405 496.9,397.6 503.1,397.6" fill="#555"/>
+<text x="508" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#444">5 V</text>
+<rect x="360" y="490" width="280" height="60" rx="8" fill="#E6EEF8" stroke="#3B6FA5" stroke-width="1.5"/>
+<text x="500.0" y="516.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">Raspberry Pi 4</text>
+<text x="500.0" y="534.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">GPIO: motors, servo PWM, sensors</text>
+<path d="M 440 490 L 440 460" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="440,460 443.1,467.4 436.9,467.4" fill="#555"/>
+<text x="432" y="479" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="end" fill="#444">trigger (direct)</text>
+<path d="M 560 460 L 560 490" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="560,490 556.9,482.6 563.1,482.6" fill="#555"/>
+<text x="568" y="479" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#444">echo (330 / 470 ohm divider)</text>
+<path d="M 360 520 L 20 520 L 20 235 L 40 235" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="40,235 32.6,238.1 32.6,231.9" fill="#555"/>
+<text x="32" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#444">IN1 to IN4, ENA, ENB (headers P1, P3)</text>
+<rect x="680" y="490" width="280" height="60" rx="8" fill="#E6EEF8" stroke="#3B6FA5" stroke-width="1.5"/>
+<text x="820.0" y="516.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#222">R5: 4.7 kohm pull-down</text>
+<text x="820.0" y="534.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333">on the PWM line (Pser1 to PSerO1)</text>
+<path d="M 640 520 L 680 520" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="680,520 672.6,523.1 672.6,516.9" fill="#555"/>
+<path d="M 820 490 L 820 375" fill="none" stroke="#555" stroke-width="1.6"/>
+<polygon points="820,375 823.1,382.4 816.9,382.4" fill="#555"/>
+<text x="830" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#444">PWM to servo (PSerO1)</text>
+</svg>

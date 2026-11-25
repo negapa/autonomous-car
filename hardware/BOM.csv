@@ -1,0 +1,37 @@
+Designator,Qty,Value,Part,Role on the board
+U1,1,L298N,Dual full-bridge motor driver (15-pin Multiwatt),Drives the two rear DC motors
+LM1,1,LM2576 (schematic symbol: -5.0),3 A step-down (buck) regulator,Makes the 5 V rail
+LM2,1,LM2576 (schematic symbol: -5.0),3 A step-down (buck) regulator,Makes the servo rail (tuned with R6)
+L1 L2,2,100 uH,Inductor,Output inductor of each buck stage
+D9 D10,2,not stated,Schottky diode,Catch diode of each buck stage
+D1-D8,8,1N4007,Rectifier diode,Flyback diodes on the four motor outputs
+C1,1,220 uF,Polarised capacitor,Bulk capacitor on the motor supply
+C2,1,100 nF,Capacitor,Decoupling on the L298N logic supply (5 V)
+C3 C6,2,100 nF,Capacitor,High-frequency decoupling on the 5 V and servo rails
+C4 C7,2,2200 uF,Polarised capacitor,Input capacitor of each buck stage
+C5 C8,2,2200 uF,Polarised capacitor,Output capacitor of each buck stage
+F1,1,not stated,Fuse,Battery input
+F2,1,not stated,Fuse,5 V rail
+F3,1,not stated,Fuse,Servo rail
+R1 R3 R7,3,330 ohm,Resistor,Echo divider: series resistor (sensor side)
+R2 R4 R8,3,470 ohm,Resistor,Echo divider: resistor to ground
+R5,1,4.7 kohm,Resistor,Pull-down on the servo PWM line
+R6,1,1 kohm,Trimmer potentiometer,Tunes the servo rail
+R12,1,220 ohm,Resistor,Current limit for LED D16 (5 V rail)
+R13,1,220 ohm,Resistor,Current limit for LED D15 (servo rail)
+R16,1,470 ohm,Resistor,Current limit for LED D17 (switched battery rail)
+D15 D16 D17,3,5 mm LED,LED,Power indicators (servo rail / 5 V rail / battery rail)
+S1,1,push button,Switch,Connects the battery voltage to the Multimeter1 header
+S2,1,SPDT toggle,Switch,Main power switch
+BAT1,1,2-pin 3.96 mm (B2P-VH),Connector,Battery connector
+J1,1,power jack,Connector,Charging / DC input jack
+usb2,1,2-pin 3.96 mm (B2P-VH),Connector,5 V output
+USB1,1,USB connector,Connector,5 V output
+P1 P3,2,3-pin header,Header,L298N inputs (IN1 IN2 ENA / IN3 IN4 ENB)
+P2 P4,2,2-pin header,Header,Motor outputs
+UltraS1-UltraS3,3,4-pin header,Header,Ultrasonic sensors (GND / echo / trigger / 5 V)
+US Rpi1-US Rpi3,3,2-pin header,Header,Echo and trigger lines to the Raspberry Pi
+PSerO1,1,3-pin header,Header,Servo (PWM / servo rail / GND)
+Pser1,1,2-pin header,Header,PWM input from the Raspberry Pi (plus GND)
+PusIn1,1,2-pin header,Header,5 V and GND port (label taken from the file)
+Multimeter1,1,2-pin header,Header,Voltmeter port
