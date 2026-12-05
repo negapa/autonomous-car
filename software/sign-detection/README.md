@@ -41,7 +41,7 @@ original file.
 cd software/sign-detection
 python sign.py
 ```
-It needs `opencv-python` and `numpy`. It opens camera index 1, shows debug windows (`DEVMODE = True`), and stops on Esc.
+It needs `opencv-python` and `numpy` (`pip install -r requirements.txt`). It opens camera index 1, shows debug windows (`DEVMODE = True`), and stops on Esc.
 The reference images are read from `reference_signs/` relative to the folder you run it from.
 
 The earlier versions are snapshots and are not set up to run on their own. `v1` also reads `reference_signs/`; `v2` reads
