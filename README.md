@@ -26,7 +26,7 @@ hardware/                 the control board
   README.md               how the board works
   control_board.PcbDoc    Altium layout
   schematic_PCB6.pdf      schematic
-  BOM.csv                 parts list
+  parts.csv                 parts list
   images/                 photo, layout render, block diagram
 software/
   ultrasonic/             final test script, hand-written drivers, earlier versions
